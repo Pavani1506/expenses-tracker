@@ -30,4 +30,9 @@ public class IncomeController {
         List<Income> income = incomeService.getIncomeByUserId(id);
         return new ResponseEntity<>(income, HttpStatus.OK);
     }
+
+    @GetMapping("/message123/{message}")
+    public ResponseEntity<String> getSMS(@PathVariable String message){
+        return new ResponseEntity<>(message,HttpStatus.OK);
+    }
 }
